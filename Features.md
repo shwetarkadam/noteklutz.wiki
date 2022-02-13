@@ -1,4 +1,4 @@
-#Features
+# Features
 
 - Markdown editor with preview
 - Can hide and show the preview
